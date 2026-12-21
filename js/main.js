@@ -76,7 +76,11 @@
       msj.textContent = 'Envía el mensaje en WhatsApp para completar tu solicitud. ';
       const a = d.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Abrir WhatsApp'; msj.append(a);
     });
+    $('[type=submit]', f).disabled = false;   // apagado hasta aquí: así los datos nunca viajan en la dirección
   });
+
+  // Fotos y video: sin menú de guardar ni arrastre (dificulta la descarga, no la impide)
+  ['contextmenu', 'dragstart'].forEach((t) => d.addEventListener(t, (e) => { if (e.target.closest && e.target.closest('img, video')) e.preventDefault(); }));
 
   // Video de portada: corre solo mientras se ve
   safe(() => {
