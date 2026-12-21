@@ -296,10 +296,8 @@ h1 sup{font-size:.5em;line-height:0;vertical-align:.55em}
 .cuotas__t thead b{font-size:1.35em}
 .cuotas__t sup{font-size:.58em;line-height:0;vertical-align:.5em}
 .cuotas__t small{display:block;font-size:13px;line-height:1.2;color:var(--muted);margin-top:2px}
-.cuotas__tm7 p{background:#00843A;color:#fff;font-weight:700;font-size:18px;line-height:1.2;text-align:center;border-radius:99px;padding:14px 22px}
-.cuotas__pie{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-top:32px}
-.cuotas__nota{display:flex;align-items:center;gap:12px;font-weight:500;line-height:1.3}.cuotas__nota .ast{width:34px;height:34px}
-.cuotas__info{border:2px solid var(--verde);border-radius:30px;padding:10px 26px;line-height:1.35;max-width:38em}
+.cuotas__pie{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:center;margin-top:32px}
+.cuotas__info{border:2px solid var(--verde);border-radius:30px;padding:10px 26px;line-height:1.35;max-width:38em;text-align:center}
 .cuotas__info span{white-space:nowrap}.cuotas__info a{color:#00752F;font-weight:700;display:inline-block;padding:10px 0;margin:-10px 0}
 @media(min-width:761px){
   .plazos,.plazos__t{display:none}
@@ -333,8 +331,8 @@ h1 sup{font-size:.5em;line-height:0;vertical-align:.55em}
   .js .cuotas__t td{display:none}.js .cuotas__t td.ve{display:block;text-align:right}
   .cuotas__t tbody th img{width:auto;height:auto;max-width:112px;max-height:50px}
   .q{font-size:27px;font-weight:500}.cuotas__t td .ast{width:20px;height:20px;margin-right:8px}
-  .cuotas__tm7 img{display:none}.cuotas__tm7 p{margin-top:20px}
-  .cuotas__pie{margin-top:20px}.cuotas__info{padding:14px 22px}
+  .cuotas__tm7{display:none}
+  .cuotas__pie{margin-top:20px}.cuotas__info{padding:14px 22px;text-align:left}
 }
 
 /* Plan Gánatela */
@@ -377,7 +375,7 @@ h1 sup{font-size:.5em;line-height:0;vertical-align:.55em}
 /* Letra y colores del diseño del cliente: Plan Gánatela y Tabla de cuotas */
 @font-face{font-family:Vorwerk;src:url(../fonts/Vorwerk-BoldItalic.otf) format("opentype");font-weight:700;font-style:italic;font-display:swap}
 @font-face{font-family:Vorwerk;src:url(../fonts/Vorwerk-MediumItalic.otf) format("opentype");font-weight:500;font-style:italic;font-display:swap}
-.gana .h2,.gana__banda,.esc,.cuotas__tm7 p{font-style:italic}
+.gana .h2,.gana__banda,.esc{font-style:italic}
 .gana__g,.cuotas__t td,.cuotas__info{font-weight:500}
 .gana__g em{font-weight:500}
 .cuotas__info span{font-weight:700}
